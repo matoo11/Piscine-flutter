@@ -1,5 +1,3 @@
-import 'dart:math';
-
 class Circle {
   double x;
   double y;
@@ -8,11 +6,11 @@ class Circle {
   Circle(this.x, this.y, this.radius);
 
   double get area {
-    return pi * radius * radius;
+    return 3.14 * radius * radius;
   }
 
   double get perimeter {
-    return 2 * pi * radius;
+    return 2 * 3.14 * radius;
   }
 
   double get rightMostCoordinate {
