@@ -5,11 +5,5 @@ class Person {
   int age;
   int height;
 
-  Person({
-    required this.name,
-    required this.cityOfOrigin,
-    required this.age,
-    required this.height,
-    this.surname = "",
-  });
+  Person(this.name, this.cityOfOrigin, this.age, this.height, [this.surname = ""]);
 }
